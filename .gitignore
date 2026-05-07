@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Streamlit
+.streamlit/
+
+# Data files (large / sensitive)
+dashboard/data/*.csv
+dashboard/data/*.xlsx
+dashboard/data/*.parquet
+dashboard/data/*.json
+
+# Model files (large binaries)
+dashboard/models/*.pkl
+dashboard/models/*.joblib
+dashboard/models/*.bin
+dashboard/models/*.pt
+dashboard/models/*.h5
+
+# Artifacts (auto-generated)
+dashboard/artifacts/*.csv
+dashboard/artifacts/*.json
+dashboard/artifacts/*.pkl
+
+# Environment / secrets
+.env
+.env.*
+secrets.toml
+*.key
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Logs
+*.log
+logs/
