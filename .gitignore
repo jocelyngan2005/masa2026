@@ -22,23 +22,15 @@ ENV/
 # Streamlit
 .streamlit/
 
-# Data files (large / sensitive)
-dashboard/data/*.csv
-dashboard/data/*.xlsx
-dashboard/data/*.parquet
-dashboard/data/*.json
-
-# Model files (large binaries)
-dashboard/models/*.pkl
-dashboard/models/*.joblib
-dashboard/models/*.bin
-dashboard/models/*.pt
-dashboard/models/*.h5
-
-# Artifacts (auto-generated)
-dashboard/artifacts/*.csv
-dashboard/artifacts/*.json
-dashboard/artifacts/*.pkl
+# Data / models / artifacts
+# Keep these tracked for hackathon demo deploys.
+# If files become too large, move to Git LFS or external storage.
+!dashboard/data/
+!dashboard/data/**
+!dashboard/models/
+!dashboard/models/**
+!dashboard/artifacts/
+!dashboard/artifacts/**
 
 # Environment / secrets
 .env

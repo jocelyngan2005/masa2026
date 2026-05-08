@@ -1,0 +1,648 @@
+Feature,SHAP_Value
+Number of maternal deaths,3.839653
+Average precipitation in depth (mm per year),2.2542772
+"Renewable internal freshwater resources, total (billion cubic meters)",0.96428454
+"Mortality rate, neonatal (per 1,000 live births)",0.74259096
+"Contributing family workers, female (% of female employment) (modeled ILO estimate)",0.548272
+"Employment in services, female (% of female employment) (modeled ILO estimate)",0.54197496
+Refugees under the mandate of the UNHCR by country or territory of origin,0.52260184
+Number of under-five deaths,0.52075696
+Number of deaths ages 5-9 years,0.49703875
+GDP per capita (constant 2015 US$),0.47766426
+"Labor force participation rate, total (% of total population ages 15-64) (modeled ILO estimate)",0.47517285
+Adjusted savings: particulate emission damage (% of GNI),0.38925353
+Population growth (annual %),0.3750671
+"Labor force, female (% of total labor force)",0.3025977
+region_Oceania,0.2937549
+Level of water stress: freshwater withdrawal as a proportion of available freshwater resources,0.2929318
+Energy use (kg of oil equivalent per capita),0.28926387
+"Employers, female (% of female employment) (modeled ILO estimate)",0.26070008
+Total natural resources rents (% of GDP),0.2564394
+Renewable internal freshwater resources per capita (cubic meters),0.2502705
+Adjusted savings: consumption of fixed capital (% of GNI),0.23475803
+"Vulnerable employment, female (% of female employment) (modeled ILO estimate)",0.22904798
+region_South Asia,0.19015719
+Land area (sq. km),0.18924987
+Carbon intensity of GDP (kg CO2e per constant 2015 US$ of GDP),0.18629402
+Ratio of female to male labor force participation rate (%) (modeled ILO estimate),0.18598814
+Agricultural land (sq. km),0.18433066
+"Employment in agriculture, female (% of female employment) (modeled ILO estimate)",0.17335007
+Sex ratio at birth (male births per female births),0.17261602
+"Primary education, duration (years)",0.17220826
+"International tourism, number of arrivals",0.1683481
+Nitrous oxide (N2O) emissions (total) excluding LULUCF (% change from 1990),0.16120903
+"Self-employed, female (% of female employment) (modeled ILO estimate)",0.16054676
+"PPG, IDA (DOD, current US$)",0.15652312
+"Annual freshwater withdrawals, total (% of internal resources)",0.15331538
+Prevalence of anemia among pregnant women (%),0.15038076
+"Employment in services, male (% of male employment) (modeled ILO estimate)",0.14993359
+Population in urban agglomerations of more than 1 million (% of total population),0.14353894
+"Households and NPISHs Final consumption expenditure per capita, PPP (constant 2021 international $)",0.13929828
+"Unemployment, female (% of female labor force) (modeled ILO estimate)",0.13836356
+Methane (CH4) emissions from Building (Energy) (Mt CO2e),0.1364994
+Population in the largest city (% of urban population),0.13377059
+GDP per capita (constant LCU),0.13134474
+Armed forces personnel (% of total labor force),0.12935355
+Employment in services (% of total employment) (modeled ILO estimate),0.12768412
+Women's share of population ages 15+ living with HIV (%),0.12204852
+Combustible renewables and waste (% of total energy),0.11909393
+Consumer price index (2010 = 100),0.11644568
+Natural gas rents (% of GDP),0.114275865
+Surface area (sq. km),0.11421868
+"Prevalence of overweight, male (modeled estimate, % of children under 5)",0.11152587
+Merchandise exports to low- and middle-income economies in Latin America & the Caribbean (% of total merchandise exports),0.10945977
+Nitrous oxide (N2O) emissions from Agriculture (Mt CO2e),0.10893947
+Capture fisheries production (metric tons),0.10538151
+Rural population,0.103025444
+"Electricity production from renewable sources, excluding hydroelectric (% of total)",0.101388864
+Rural population (% of total population),0.10058328
+Arable land (hectares per person),0.09336992
+"Labor force participation rate, female (% of female population ages 15+) (modeled ILO estimate)",0.09162136
+Arable land (hectares),0.09083929
+DEC alternative conversion factor (LCU per US$),0.09053558
+"Vulnerable employment, male (% of male employment) (modeled ILO estimate)",0.09045628
+"Tuberculosis case detection rate (%, all forms)",0.090056285
+Permanent cropland (% of land area),0.08888802
+Forest area (% of land area),0.08431969
+"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",0.0838795
+Statistical performance indicators (SPI): Pillar 1 data use score (scale 0-100),0.07934426
+"Self-employed, male (% of male employment) (modeled ILO estimate)",0.07897452
+Alternative and nuclear energy (% of total energy use),0.07864013
+"Prevalence of overweight, female (modeled estimate, % of children under 5)",0.078470856
+"Services, value added per worker (constant 2015 US$)",0.07673697
+Carbon dioxide (CO2) emissions from Waste (Mt CO2e),0.07569435
+"Prevalence of overweight (modeled estimate, % of children under 5)",0.0753785
+Population density (people per sq. km of land area),0.075104035
+"Official exchange rate (LCU per US$, period average)",0.07451695
+Number of neonatal deaths,0.07199346
+"Population, female (% of total population)",0.07178351
+"Secondary education, duration (years)",0.071596764
+"Population ages 0-14, female",0.07148636
+Nitrous oxide (N2O) emissions from Industrial Combustion (Energy) (Mt CO2e),0.07130961
+Adults (ages 15+) and children (ages 0-14) newly infected with HIV,0.069687255
+Carbon dioxide (CO2) emissions from Industrial Processes (Mt CO2e),0.068059064
+"Adolescent fertility rate (births per 1,000 women ages 15-19)",0.06682623
+"Unemployment, youth female (% of female labor force ages 15-24) (modeled ILO estimate)",0.06485217
+Arable land (% of land area),0.06462249
+Nitrous oxide (N2O) emissions from Industrial Processes (Mt CO2e),0.063613236
+"People using safely managed sanitation services, urban (% of urban population)",0.06291009
+"Prevalence of HIV, female (% ages 15-24)",0.06269926
+Medium and high-tech manufacturing value added (% manufacturing value added),0.06262238
+Land under cereal production (hectares),0.0625357
+"GDP per capita, PPP (constant 2021 international $)",0.06192213
+"People using safely managed sanitation services, rural (% of rural population)",0.06091734
+Total fisheries production (metric tons),0.06074562
+"Prevalence of HIV, total (% of population ages 15-49)",0.060137022
+Forest area (sq. km),0.06012845
+Import unit value index (2015 = 100),0.058975175
+"PPP conversion factor, private consumption (LCU per international $)",0.05893044
+"Contributing family workers, total (% of total employment) (modeled ILO estimate)",0.057400297
+"Energy imports, net (% of energy use)",0.056767296
+"Net financial flows, IDA (NFL, current US$)",0.056291483
+"Unemployment, male (% of male labor force) (modeled ILO estimate)",0.055623647
+Methane (CH4) emissions (total) excluding LULUCF (% change from 1990),0.0547635
+"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",0.05406354
+"Armed forces personnel, total",0.053834375
+"Incidence of HIV, all (per 1,000 uninfected population)",0.05358452
+"GDP per capita, PPP (current international $)",0.05342747
+Number of deaths ages 10-14 years,0.053296413
+"Employment in industry, female (% of female employment) (modeled ILO estimate)",0.052140255
+Total debt service (% of GNI),0.050033547
+Cereal production (metric tons),0.048032664
+Price level index (Households and NPISHs Final consumption expenditure),0.047987048
+Merchandise imports from low- and middle-income economies outside region (% of total merchandise imports),0.047768828
+"Incidence of tuberculosis (per 100,000 people)",0.046886865
+Children (0-14) living with HIV,0.046276584
+Kaya_Proxy_Urban_Carbon,0.045402322
+"Electricity production from oil, gas and coal sources (% of total)",0.04488497
+"Employment to population ratio, ages 15-24, female (%) (modeled ILO estimate)",0.044215187
+"PPP conversion factor, GDP (LCU per international $)",0.0440758
+Adjusted savings: net forest depletion (current US$),0.043862738
+"Labor force participation rate, female (% of female population ages 15-64) (modeled ILO estimate)",0.043390825
+Nitrous oxide (N2O) emissions from Building (Energy) (Mt CO2e),0.043124057
+Cereal yield (kg per hectare),0.041834995
+Nitrous oxide (N2O) emissions from Waste (Mt CO2e),0.041111995
+Mobile cellular subscriptions (per 100 people),0.040885147
+"Labor force participation rate for ages 15-24, female (%) (modeled ILO estimate)",0.040746078
+"Population ages 80 and above, male (% of male population)",0.040126882
+"Mortality rate, adult, male (per 1,000 male adults)",0.03994354
+Military expenditure (% of GDP),0.039541826
+"Agriculture, forestry, and fishing, value added (constant LCU)",0.0392118
+Methane (CH4) emissions from Waste (Mt CO2e),0.038184896
+Agricultural land (% of land area),0.03786306
+Methane (CH4) emissions from Fugitive Emissions (Energy) (Mt CO2e),0.0378557
+Asylum-seekers by country or territory of origin,0.03750168
+Adjusted savings: education expenditure (% of GNI),0.037312344
+"Employment to population ratio, 15+, total (%) (modeled ILO estimate)",0.03716312
+Coal rents (% of GDP),0.036812175
+Electricity production from coal sources (% of total)_roll3_avg,0.036729805
+Electricity production from natural gas sources (% of total),0.036472682
+"Manufacturing, value added (constant LCU)",0.036171958
+"Claims on central government, etc. (% GDP)",0.035803042
+"Employment to population ratio, 15+, female (%) (modeled ILO estimate)",0.035504404
+Merchandise imports from low- and middle-income economies in Latin America & the Caribbean (% of total merchandise imports),0.034638233
+"Unemployment, youth male (% of male labor force ages 15-24) (modeled ILO estimate)",0.0335734
+"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",0.033175703
+Merchandise imports from low- and middle-income economies in South Asia (% of total merchandise imports),0.031769734
+Adjusted savings: mineral depletion (% of GNI),0.030966522
+GDP deflator (base year varies by country),0.030955672
+Carbon dioxide (CO2) net fluxes from LULUCF - Organic Soil (Mt CO2e),0.030713083
+Forest rents (% of GDP),0.030561278
+"Annual freshwater withdrawals, total (billion cubic meters)",0.030544104
+Aquaculture production (metric tons),0.030361323
+Export unit value index (2015 = 100),0.030355003
+"Incidence of HIV, ages 15-49 (per 1,000 uninfected population ages 15-49)",0.030229805
+"Annual freshwater withdrawals, industry (% of total freshwater withdrawal)",0.029656697
+Adjusted savings: natural resources depletion (% of GNI),0.02937529
+"IBRD loans and IDA credits (DOD, current US$)",0.029347496
+General government final consumption expenditure (% of GDP),0.029247856
+Employment in industry (% of total employment) (modeled ILO estimate),0.028759444
+"IMF repurchases and charges (TDS, current US$)",0.028267018
+Methane (CH4) emissions (total) excluding LULUCF (Mt CO2e),0.028091207
+Young people (ages 15-24) newly infected with HIV,0.027273646
+UHC service coverage sub-index on non-communicable diseases,0.027231755
+Carbon dioxide (CO2) net fluxes from LULUCF - Deforestation (Mt CO2e),0.027116496
+Carbon dioxide (CO2) emissions (total) excluding LULUCF (% change from 1990),0.02686068
+"Population ages 05-09, male (% of male population)",0.026709551
+"Population, male",0.026700843
+Export volume index (2015 = 100),0.02662421
+"Unemployment, total (% of total labor force) (modeled ILO estimate)",0.02647393
+"Population, male (% of total population)",0.02593296
+Adjusted savings: energy depletion (% of GNI),0.025745196
+F-gases emissions from Industrial Processes (Mt CO2e),0.025296714
+region_Southeast Asia,0.025267474
+Urban population,0.024611644
+"Exports of goods, services and primary income (BoP, current US$)",0.024563782
+Prevalence of anemia among non-pregnant women (% of women ages 15-49),0.024413997
+Individuals using the Internet (% of population),0.024402179
+"Maternal mortality ratio (modeled estimate, per 100,000 live births)",0.024383945
+region_Eastern Europe & Central Asia,0.024104005
+"GNI per capita, PPP (current international $)",0.024089362
+Adjusted savings: particulate emission damage (current US$),0.023964982
+Commercial service exports (current US$),0.023608243
+Exports of goods and services (% of GDP),0.02357653
+"Employment to population ratio, 15+, male (%) (modeled ILO estimate)",0.023379924
+Merchandise exports to low- and middle-income economies outside region (% of total merchandise exports),0.023342917
+Electricity production from coal sources (% of total),0.023028195
+GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),0.022720132
+Net domestic credit (current LCU),0.022566933
+Methane (CH4) emissions from Industrial Combustion (Energy) (Mt CO2e),0.022437595
+GDP per unit of energy use (PPP $ per kg of oil equivalent),0.022009527
+"Death rate, crude (per 1,000 people)",0.021932237
+Rural population growth (annual %),0.021931486
+"Labor force participation rate, total (% of total population ages 15+) (modeled ILO estimate)",0.021814758
+Oil rents (% of GDP),0.021777418
+"Mortality from CVD, cancer, diabetes or CRD between exact ages 30 and 70, male (%)",0.021696039
+Trade in services (% of GDP),0.02156271
+External debt stocks (% of GNI),0.02145294
+Current health expenditure (% of GDP),0.021308182
+"Labor force participation rate for ages 15-24, male (%) (modeled ILO estimate)",0.021261621
+Access to clean fuels and technologies for cooking (% of population),0.021134498
+"Labor force participation rate, male (% of male population ages 15-64) (modeled ILO estimate)",0.020980155
+Export value index (2015 = 100),0.020844664
+"Employers, male (% of male employment) (modeled ILO estimate)",0.020629762
+"Personal remittances, paid (current US$)",0.020468635
+"Merchandise exports by the reporting economy, residual (% of total merchandise exports)",0.02044418
+Domestic private health expenditure (% of current health expenditure),0.02017628
+Merchandise exports to low- and middle-income economies in Sub-Saharan Africa (% of total merchandise exports),0.020172186
+Out-of-pocket expenditure (% of current health expenditure),0.019910965
+Adjusted savings: education expenditure (current US$),0.019910544
+"Labor force participation rate, male (% of male population ages 15+) (modeled ILO estimate)",0.019789264
+People using at least basic drinking water services (% of population),0.01972358
+Food production index (2014-2016 = 100),0.019456312
+Children (ages 0-14) newly infected with HIV,0.019240022
+"Total alcohol consumption per capita (liters of pure alcohol, projected estimates, 15+ years of age)",0.019229632
+"Population ages 0-14, male",0.019076886
+Net official development assistance received (constant 2021 US$),0.019050945
+Electricity production from oil sources (% of total),0.01896496
+"Life expectancy at birth, female (years)",0.018952394
+"Employers, total (% of total employment) (modeled ILO estimate)",0.01879349
+"Industry (including construction), value added (constant 2015 US$)",0.018785955
+Broad money (current LCU),0.018722579
+Net official development assistance received (current US$),0.018719528
+Net migration,0.018571265
+Carbon dioxide (CO2) net fluxes from LULUCF - Forest Land (Mt CO2e),0.018531702
+"Services, value added (constant 2015 US$)",0.018497396
+"Population ages 30-34, male (% of male population)",0.018447705
+"Population ages 15-19, female (% of female population)",0.018346265
+"Merchandise imports by the reporting economy, residual (% of total merchandise imports)",0.01803794
+"Population ages 65 and above, male",0.018025331
+"Total reserves (includes gold, current US$)",0.017897917
+Merchandise imports from low- and middle-income economies in Sub-Saharan Africa (% of total merchandise imports),0.017686952
+"Probability of dying among youth ages 20-24 years (per 1,000)",0.017650032
+"Air transport, registered carrier departures worldwide",0.01758911
+"Services, value added (% of GDP)",0.01756459
+Net ODA received (% of GNI),0.01753104
+Households and NPISHs Final consumption expenditure (constant LCU),0.017462134
+UHC service coverage sub-index on service capacity and access,0.017331563
+Scientific and technical journal articles,0.016864937
+Gross capital formation (current LCU),0.016147397
+"Net financial flows, RDB concessional (NFL, current US$)",0.01580646
+Medium and high-tech exports (% manufactured exports),0.015191073
+"Multilateral debt service (TDS, current US$)",0.015136294
+GNI per capita (current LCU),0.014997867
+Nitrous oxide (N2O) emissions (total) excluding LULUCF (Mt CO2e),0.0147910025
+"People using at least basic drinking water services, rural (% of rural population)",0.014734387
+Population in largest city,0.014634998
+"Services, value added (constant LCU)",0.014528967
+Antiretroviral therapy coverage (% of people living with HIV),0.014491447
+Broad money (% of GDP),0.0144160865
+Adjusted net national income (current US$),0.014313105
+"Net secondary income (BoP, current US$)",0.014271086
+"Vulnerable employment, total (% of total employment) (modeled ILO estimate)",0.014175271
+Import value index (2015 = 100),0.014152882
+Adjusted net national income per capita (current US$),0.014133448
+"Air transport, passengers carried",0.013922732
+Merchandise exports to high-income economies (% of total merchandise exports),0.013894135
+"Employment in industry, male (% of male employment) (modeled ILO estimate)",0.0138321435
+"Debt service on external debt, public and publicly guaranteed (PPG) (TDS, current US$)",0.0137738
+"Electricity production from renewable sources, excluding hydroelectric (kWh)",0.013765404
+Military expenditure (% of general government expenditure),0.013578058
+"Birth rate, crude (per 1,000 people)",0.0135675045
+Discrepancy in expenditure estimate of GDP (current LCU),0.013463641
+"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)",0.0133729875
+Monetary Sector credit to private sector (% GDP),0.013281722
+"Population ages 35-39, female (% of female population)",0.013275992
+"Short-term debt (% of exports of goods, services and primary income)",0.013256998
+Total greenhouse gas emissions excluding LULUCF (% change from 1990),0.013102049
+Electric power consumption (kWh per capita),0.013058564
+"Population ages 65-69, female (% of female population)",0.0130331945
+Real effective exchange rate index (2010 = 100),0.012972306
+Fertilizer consumption (kilograms per hectare of arable land),0.012862799
+"Primary education, pupils",0.012760021
+"Survival to age 65, male (% of cohort)",0.012661141
+Carbon dioxide (CO2) net fluxes from LULUCF - Total excluding non-tropical fires (Mt CO2e),0.01260693
+Carbon dioxide (CO2) net fluxes from LULUCF - Other Land (Mt CO2e),0.012510631
+Electricity production from hydroelectric sources (% of total),0.012401142
+Merchandise trade (% of GDP),0.01235161
+Merchandise imports from low- and middle-income economies within region (% of total merchandise imports),0.012277517
+"Communications, computer, etc. (% of service exports, BoP)",0.012232194
+Merchandise exports to low- and middle-income economies in Middle East & North Africa (% of total merchandise exports),0.0122110685
+"Water productivity, total (constant 2015 US$ GDP per cubic meter of total freshwater withdrawal)",0.012198984
+"Population ages 35-39, male (% of male population)",0.012187373
+Import volume index (2015 = 100),0.012164134
+Net secondary income (Net current transfers from abroad) (current US$),0.012018946
+"Total debt service (% of exports of goods, services and primary income)",0.012008157
+Net primary income (Net income from abroad) (current US$),0.0120036295
+"Annual freshwater withdrawals, domestic (% of total freshwater withdrawal)",0.0119408015
+Prevalence of anemia among women of reproductive age (% of women ages 15-49),0.011891046
+"Probability of dying among adolescents ages 10-14 years (per 1,000)",0.011879035
+"People using safely managed drinking water services, urban (% of urban population)",0.011720785
+"Manufacturing, value added (constant 2015 US$)",0.011714339
+"Debt service on external debt, total (TDS, current US$)",0.011691444
+Number of infant deaths,0.011641877
+Merchandise exports to low- and middle-income economies in East Asia & Pacific (% of total merchandise exports),0.011600393
+General government final consumption expenditure (current US$),0.011542776
+External balance on goods and services (% of GDP),0.011523312
+Adjusted savings: carbon dioxide damage (% of GNI),0.011383208
+Carbon intensity of GDP (kg CO2e per 2021 PPP $ of GDP),0.011349674
+Gross domestic savings (current LCU),0.011340954
+Gross value added at basic prices (GVA) (constant LCU),0.011188662
+"Population ages 25-29, female (% of female population)",0.011156992
+"Inflation, GDP deflator (annual %)",0.011148107
+Renewable energy consumption (% of total final energy consumption),0.0111148795
+GDP (constant LCU),0.011073865
+"Incidence of malaria (per 1,000 population at risk)",0.010999238
+Short-term debt (% of total external debt),0.010920664
+"Age dependency ratio, old (% of working-age population)",0.0108917365
+Taxes less subsidies on products (current US$),0.010852711
+"Households and NPISHs Final consumption expenditure, PPP (constant 2021 international $)",0.010821874
+Net barter terms of trade index (2015 = 100),0.010821437
+Imports of goods and services (% of GDP),0.010794076
+GDP per capita (current LCU),0.0107505
+Adjusted savings: energy depletion (current US$),0.010745716
+Total greenhouse gas emissions excluding LULUCF (Mt CO2e),0.010587708
+Crop production index (2014-2016 = 100),0.010522361
+"Mortality rate, under-5, male (per 1,000 live births)",0.010450866
+"Population ages 25-29, male (% of male population)",0.010440482
+General government final consumption expenditure (current LCU),0.01043025
+"Manufacturing, value added (% of GDP)",0.0103127025
+Adjusted savings: mineral depletion (current US$),0.01025429
+"External debt stocks, long-term (DOD, current US$)",0.010231858
+"Incidence of HIV, ages 15-24 (per 1,000 uninfected population ages 15-24)",0.010187733
+"Total alcohol consumption per capita, female (liters of pure alcohol, projected estimates, female 15+ years of age)",0.010178851
+"Population ages 40-44, female (% of female population)",0.010108713
+Livestock production index (2014-2016 = 100),0.009957974
+Merchandise imports from low- and middle-income economies in Middle East & North Africa (% of total merchandise imports),0.00986732
+Carbon dioxide (CO2) emissions from Building (Energy) (Mt CO2e),0.0098518785
+Total greenhouse gas emissions excluding LULUCF per capita (t CO2e/capita),0.009812314
+Prevalence of undernourishment (% of population),0.0098105725
+"Population ages 75-79, female (% of female population)",0.00977855
+"Population ages 15-64, female (% of female population)",0.009742674
+Military expenditure (current LCU),0.009654329
+Public and publicly guaranteed debt service (% of GNI),0.009625745
+Methane (CH4) emissions from Industrial Processes (Mt CO2e),0.009581818
+Newborns protected against tetanus (%),0.00957017
+Primary school starting age (years),0.0094913365
+Domestic general government health expenditure (% of general government expenditure),0.009485515
+"Population ages 15-64, male",0.009440596
+"Population ages 15-64, male (% of male population)",0.009309672
+Methane (CH4) emissions from Agriculture (Mt CO2e),0.009303016
+"Population ages 20-24, female (% of female population)",0.00923709
+Terms of trade adjustment (constant LCU),0.009115097
+Price level index (GDP),0.009010641
+"Labor force, total",0.008987832
+"Population ages 70-74, male (% of male population)",0.008937787
+Transport services (% of commercial service imports),0.008931064
+Carbon dioxide (CO2) emissions from Power Industry (Energy) (Mt CO2e)_lag1,0.008771529
+"PPG, official creditors (NFL, US$)",0.008759061
+Carbon dioxide (CO2) emissions from Agriculture (Mt CO2e),0.008574641
+"Probability of dying among adolescents ages 15-19 years (per 1,000)",0.008508878
+"Population ages 55-59, male (% of male population)",0.008497424
+"Population ages 70-74, female (% of female population)",0.008497292
+"Mortality from CVD, cancer, diabetes or CRD between exact ages 30 and 70, female (%)",0.008494567
+"Wage and salaried workers, total (% of total employment) (modeled ILO estimate)",0.008487906
+"Population ages 50-54, female (% of female population)",0.008444385
+Trade (% of GDP),0.008425474
+"Mortality rate attributed to unintentional poisoning, male (per 100,000 male population)",0.008415811
+"Industry (including construction), value added (current US$)",0.008372025
+"Industry (including construction), value added (annual % growth)",0.008369551
+Carbon dioxide (CO2) emissions from Power Industry (Energy) (Mt CO2e),0.008324407
+Mineral rents (% of GDP),0.008316699
+"People using at least basic sanitation services, urban (% of urban population)",0.008300563
+"Employment to population ratio, ages 15-24, male (%) (modeled ILO estimate)",0.008236388
+"Manufacturing, value added (current LCU)",0.008224275
+Electricity production from coal sources (% of total)_lag3,0.008180165
+region_Latin America & Caribbean,0.0081771305
+"Labor force participation rate for ages 15-24, total (%) (modeled ILO estimate)",0.008173384
+Merchandise exports to low- and middle-income economies in South Asia (% of total merchandise exports),0.008151134
+"Mortality rate attributed to unintentional poisoning (per 100,000 population)",0.008146209
+Renewable electricity output (% of total electricity output),0.008063805
+Population in urban agglomerations of more than 1 million,0.008017219
+"Population ages 20-24, male (% of male population)",0.008014603
+"Computer, communications and other services (% of commercial service exports)",0.00794746
+GDP deflator: linked series (base year varies by country),0.007947073
+"Inflation, consumer prices (annual %)",0.007861793
+"People practicing open defecation, urban (% of urban population)",0.007856834
+"Industry (including construction), value added per worker (constant 2015 US$)",0.007697974
+Multilateral debt service (% of public and publicly guaranteed debt service),0.0076903715
+"Suicide mortality rate, male (per 100,000 male population)",0.0076723094
+"Primary income receipts (BoP, current US$)",0.007658154
+"International tourism, expenditures for travel items (current US$)",0.007643331
+Gross capital formation (% of GDP),0.0075875386
+GDP per person employed (constant 2021 PPP $),0.0075554973
+Travel services (% of commercial service imports),0.007513305
+"Population ages 80 and above, female (% of female population)",0.007477632
+Households and NPISHs final consumption expenditure: linked series (current LCU),0.007474908
+Carbon dioxide (CO2) emissions excluding LULUCF per capita (t CO2e/capita),0.007404333
+"External debt stocks, total (DOD, current US$)",0.007309911
+"Population ages 15-19, male (% of male population)",0.0072780633
+Employment in agriculture (% of total employment) (modeled ILO estimate),0.007207657
+Merchandise imports from low- and middle-income economies in East Asia & Pacific (% of total merchandise imports),0.007184659
+Net foreign assets (current LCU),0.0071820165
+"Population ages 30-34, female (% of female population)",0.0071796896
+Carbon dioxide (CO2) emissions from Transport (Energy) (Mt CO2e),0.0071644736
+"Population ages 40-44, male (% of male population)",0.007161826
+"GDP, PPP (constant 2021 international $)",0.0070603318
+Proportion of seats held by women in national parliaments (%),0.0070528346
+"Prevalence of HIV, male (% ages 15-24)",0.007051074
+Exports as a capacity to import (constant LCU),0.007029168
+"Computer, communications and other services (% of commercial service imports)",0.007026157
+Gross value added at basic prices (GVA) (constant 2015 US$),0.0069932984
+"Debt service (PPG and IMF only, % of exports of goods, services and primary income)",0.0068994807
+Gross fixed capital formation (current LCU),0.00682106
+"Agriculture, forestry, and fishing, value added (annual % growth)",0.0067779403
+"Population ages 0-14, male (% of male population)",0.0067714113
+Low-birthweight babies (% of births),0.0066697127
+"Suicide mortality rate (per 100,000 population)",0.0066669667
+"Population ages 65-69, male (% of male population)",0.006635474
+Nitrous oxide (N2O) emissions from Fugitive Emissions (Energy) (Mt CO2e),0.0065897554
+Merchandise exports to economies in the Arab World (% of total merchandise exports),0.006574047
+Gross fixed capital formation (constant LCU),0.006529595
+Tuberculosis treatment success rate (% of new cases),0.00648793
+Electric power transmission and distribution losses (% of output),0.0064863293
+"Manufacturing, value added (annual % growth)",0.006448627
+"Agriculture, forestry, and fishing, value added (current US$)",0.006376349
+"Mortality rate, infant, female (per 1,000 live births)",0.0063639157
+"Services, value added (annual % growth)",0.006358821
+"Compulsory education, duration (years)",0.006269355
+"Domestic private health expenditure per capita, PPP (current international $)",0.0062210904
+"Employment in agriculture, male (% of male employment) (modeled ILO estimate)",0.0061949277
+Gross fixed capital formation (% of GDP),0.0061395937
+"Access to electricity, rural (% of rural population)",0.006129143
+"Life expectancy at birth, total (years)",0.00611943
+Final consumption expenditure (current US$),0.0060842745
+Fixed telephone subscriptions (per 100 people),0.0060454835
+External balance on goods and services (current US$),0.0060142796
+"Industry (including construction), value added (constant LCU)",0.0060040825
+"Agriculture, forestry, and fishing, value added per worker (constant 2015 US$)",0.005966051
+"Mortality from CVD, cancer, diabetes or CRD between exact ages 30 and 70 (%)",0.0058344794
+GDP growth (annual %),0.005816741
+Claims on private sector (annual growth as % of broad money),0.005802283
+"Suicide mortality rate, female (per 100,000 female population)",0.0057778317
+Merchandise exports to low- and middle-income economies within region (% of total merchandise exports),0.005754465
+"People using at least basic drinking water services, urban (% of urban population)",0.0057473667
+Exports of goods and services (constant LCU),0.0057396577
+Adjusted savings: net forest depletion (% of GNI),0.0056913495
+"Contributing family workers, male (% of male employment) (modeled ILO estimate)",0.005686218
+"Net financial flows, others (NFL, current US$)",0.005685463
+Mobile cellular subscriptions,0.00568535
+Access to electricity (% of population),0.0056668115
+"Industry (including construction), value added (% of GDP)",0.0056605744
+"Industry (including construction), value added (current LCU)",0.0056593954
+Households and NPISHs final consumption expenditure (% of GDP),0.005656192
+Methane (CH4) emissions from Power Industry (Energy) (Mt CO2e),0.005600428
+"Population ages 60-64, female (% of female population)",0.0055920444
+"External debt stocks, short-term (DOD, current US$)",0.0055220337
+"Population ages 0-14, total",0.0054426794
+"Personal remittances, received (current US$)",0.005398229
+Commercial service imports (current US$),0.005382447
+"Agriculture, forestry, and fishing, value added (% of GDP)",0.005343786
+Age dependency ratio (% of working-age population),0.0053360593
+Merchandise exports to low- and middle-income economies in Europe & Central Asia (% of total merchandise exports),0.005288744
+Changes in inventories (current LCU),0.005271069
+Net ODA received per capita (current US$),0.0052533355
+"Manufacturing, value added (current US$)",0.005233384
+Methane (CH4) emissions from Transport (Energy) (Mt CO2e),0.005192967
+"UHC service coverage sub-index on reproductive, maternal, newborn and child health",0.005149597
+"Total alcohol consumption per capita, male (liters of pure alcohol, projected estimates, male 15+ years of age)",0.0051297755
+"Net financial flows, bilateral (NFL, current US$)",0.005121143
+Urban population growth (annual %),0.0051116087
+Number of deaths ages 15-19 years,0.0051029134
+Adults (ages 15-49) newly infected with HIV,0.0050975843
+Lifetime risk of maternal death (%),0.0050919717
+Gross domestic savings (current US$),0.0050740736
+Merchandise imports from high-income economies (% of total merchandise imports),0.0050118887
+Exports of goods and services (current LCU),0.005006798
+Adjusted savings: consumption of fixed capital (current US$),0.0049775504
+Net primary income (Net income from abroad) (current LCU),0.004935377
+"Mortality rate, adult, female (per 1,000 female adults)",0.0048488462
+Final consumption expenditure (% of GDP),0.004821503
+"Self-employed, total (% of total employment) (modeled ILO estimate)",0.004775317
+Merchandise imports from low- and middle-income economies in Europe & Central Asia (% of total merchandise imports),0.0047587897
+"People using safely managed drinking water services, rural (% of rural population)",0.0047485856
+"GDP, PPP (current international $)",0.004657714
+"Agriculture, forestry, and fishing, value added (current LCU)",0.004636602
+"GNI per capita, Atlas method (current US$)",0.004581249
+"Primary income payments (BoP, current US$)",0.004574591
+"Population ages 65 and above, total",0.0045654527
+"Communications, computer, etc. (% of service imports, BoP)",0.0045595937
+"Net errors and omissions (BoP, current US$)",0.004553589
+Nitrous oxide (N2O) emissions from Power Industry (Energy) (Mt CO2e),0.004482139
+"Mortality rate attributed to unintentional poisoning, female (per 100,000 female population)",0.0044599273
+"Public and publicly guaranteed debt service (% of exports of goods, services and primary income)",0.004286779
+"Use of IMF credit (DOD, current US$)",0.0042757206
+"Population ages 75-79, male (% of male population)",0.004251852
+Number of deaths ages 20-24 years,0.004242096
+"International tourism, receipts for travel items (current US$)",0.0041298163
+"Access to clean fuels and technologies for cooking, rural (% of rural population)",0.004081671
+"Prevalence of stunting, height for age (modeled estimate, % of children under 5)",0.0040506143
+People using at least basic sanitation services (% of population),0.0040377956
+Imports of goods and services (current US$),0.0040140064
+"IFC, private nonguaranteed (NFL, US$)",0.0039885803
+"Immunization, measles (% of children ages 12-23 months)",0.0039777425
+Military expenditure (current USD),0.0039728223
+"Foreign direct investment, net inflows (BoP, current US$)",0.0039566145
+"Employment to population ratio, ages 15-24, total (%) (modeled ILO estimate)",0.0038289642
+"Population ages 65 and above, female",0.0038030343
+"Exports of goods and services (BoP, current US$)",0.0037762541
+Total reserves (% of total external debt),0.003771984
+Households and NPISHs Final consumption expenditure (current US$),0.0037460777
+"Population ages 10-14, male (% of male population)",0.0037138273
+"Population ages 65 and above, male (% of male population)",0.003687887
+"Current account balance (BoP, current US$)",0.003655334
+Short-term debt (% of total reserves),0.0036234816
+"Net financial flows, multilateral (NFL, current US$)",0.0035849425
+Gross fixed capital formation (annual % growth),0.0035651133
+"Current health expenditure per capita, PPP (current international $)",0.0035612467
+"Population ages 15-64, female",0.0035312918
+Bank liquid reserves to bank assets ratio (%),0.0034924163
+GNI: linked series (current LCU),0.0034574019
+Broad money growth (annual %),0.0034495858
+"Population ages 00-04, male (% of male population)",0.0034202032
+Carbon dioxide (CO2) emissions (total) excluding LULUCF (Mt CO2e),0.0033336931
+Domestic credit to private sector by banks (% of GDP),0.0033335555
+"Wage and salaried workers, male (% of male employment) (modeled ILO estimate)",0.0033304158
+Total reserves minus gold (current US$),0.003291773
+"Wage and salaried workers, female (% of female employment) (modeled ILO estimate)",0.0032899557
+"Population ages 55-59, female (% of female population)",0.0032572066
+"Life expectancy at birth, male (years)",0.0032379106
+Carbon dioxide (CO2) emissions from Industrial Combustion (Energy) (Mt CO2e),0.0032282092
+Adjusted savings: carbon dioxide damage (current US$),0.0032140738
+"Agriculture, forestry, and fishing, value added (constant 2015 US$)",0.0031782172
+People using safely managed sanitation services (% of population),0.003170046
+Fixed telephone subscriptions,0.0031324702
+Lifetime risk of maternal death (1 in: rate varies by country),0.003053591
+GNI (current US$),0.0030342294
+Broad money to total reserves ratio,0.003008523
+External balance on goods and services (current LCU),0.0030010948
+Carbon dioxide (CO2) emissions from Power Industry (Energy) (Mt CO2e)_roll3_avg,0.0029913655
+Gross domestic income (constant LCU),0.0029787857
+"Goods exports (BoP, current US$)",0.0029359357
+"Access to clean fuels and technologies for cooking, urban (% of urban population)",0.0029245836
+"Services, value added (current LCU)",0.0028941939
+Carbon dioxide (CO2) emissions from Fugitive Emissions (Energy) (Mt CO2e),0.002859722
+Domestic general government health expenditure (% of GDP),0.002851688
+"Probability of dying among children ages 5-9 years (per 1,000)",0.002766454
+"Population ages 10-14, female (% of female population)",0.0027594133
+Nitrous oxide (N2O) emissions from Transport (Energy) (Mt CO2e),0.0027547595
+Claims on central government (annual growth as % of broad money),0.0027538897
+Gross national expenditure (% of GDP),0.002734349
+"Foreign direct investment, net inflows (% of GDP)",0.00266556
+"Mortality rate, under-5, female (per 1,000 live births)",0.0026443824
+"Population ages 45-49, male (% of male population)",0.0026294533
+Gross value added at basic prices (GVA) (current US$),0.0025352552
+Merchandise imports from economies in the Arab World (% of total merchandise imports),0.0024922537
+Gross value added at basic prices (GVA) (current LCU),0.0024794235
+"Net trade in goods and services (BoP, current US$)",0.00246551
+"Population ages 0-14, female (% of female population)",0.002429546
+Imports of goods and services (current LCU),0.0024257654
+Antiretroviral therapy coverage for PMTCT (% of pregnant women living with HIV),0.0024252888
+"Inflation, GDP deflator: linked series (annual %)",0.0024173607
+Domestic general government health expenditure (% of current health expenditure),0.0024006232
+Taxes less subsidies on products (current LCU),0.0023800617
+"Transport services (% of service imports, BoP)",0.002363186
+Out-of-pocket expenditure per capita (current US$),0.0023237139
+Net primary income (Net income from abroad) (constant LCU),0.002262669
+"Access to electricity, urban (% of urban population)",0.002247235
+Net secondary income (Net current transfers from abroad) (current LCU),0.0022202078
+"Net financial account (BoP, current US$)",0.0021757293
+UHC service coverage index,0.002174861
+GDP (current US$),0.0021541996
+"Net trade in goods (BoP, current US$)",0.0021388559
+External health expenditure (% of current health expenditure),0.0020669259
+"Domestic general government health expenditure per capita, PPP (current international $)",0.0020388192
+"Reserves and related items (BoP, current US$)",0.0020244836
+GDP per capita growth (annual %),0.0019777222
+External health expenditure per capita (current US$),0.001972715
+"Travel services (% of service imports, BoP)",0.0019161856
+"Goods imports (BoP, current US$)",0.0019121134
+Lower secondary school starting age (years),0.0018681708
+"Services, value added (current US$)",0.0018541823
+"Population ages 05-09, female (% of female population)",0.0018227908
+"Age dependency ratio, young (% of working-age population)",0.0018070729
+Urban population (% of total population),0.0017322913
+"Population ages 65 and above, female (% of female population)",0.001729822
+"Population ages 60-64, male (% of male population)",0.0017001391
+"Service exports (BoP, current US$)",0.0016770024
+Population ages 0-14 (% of total population),0.0016288155
+GDP (constant 2015 US$),0.0015512393
+"Out-of-pocket expenditure per capita, PPP (current international $)",0.0015333716
+Changes in inventories (current US$),0.00151589
+Merchandise exports (current US$),0.0014843781
+"Imports of goods, services and primary income (BoP, current US$)",0.0014718032
+Carbon dioxide (CO2) emissions from Power Industry (Energy) (Mt CO2e)_lag3,0.0014615662
+"Net ODA provided, to the least developed countries (current US$)",0.0014205537
+GDP per capita (current US$),0.001413562
+GDP: linked series (current LCU),0.0013918389
+Households and NPISHs Final consumption expenditure (current LCU),0.0013818556
+Imports of goods and services (constant LCU),0.0013511851
+"Population, total",0.0013378623
+"Population ages 45-49, female (% of female population)",0.0013284083
+Merchandise imports (current US$),0.0012802993
+"Prevalence of stunting, height for age, female (modeled estimate, % of children under 5)",0.0012738712
+Total reserves in months of imports,0.0012734303
+Population ages 65 and above (% of total population),0.0012605999
+Current account balance (% of GDP),0.0012351201
+Electricity production from nuclear sources (% of total),0.0011747843
+"Net primary income (BoP, current US$)",0.0011639503
+Energy intensity level of primary energy (MJ/$2017 PPP GDP),0.0011204631
+Final consumption expenditure (constant LCU),0.0011015711
+"Mortality rate, under-5 (per 1,000 live births)",0.0010957717
+Merchandise exports by the reporting economy (current US$),0.0010707334
+Domestic private health expenditure per capita (current US$),0.0010469224
+"Mortality rate, infant, male (per 1,000 live births)",0.0010442146
+UHC service coverage sub-index on infectious diseases,0.0010097725
+Electricity production from coal sources (% of total)_lag1,0.00096953334
+"Population ages 50-54, male (% of male population)",0.00094543584
+Refugees under the mandate of the UNRWA by country or territory of asylum,0.0009414615
+Exports of goods and services (current US$),0.00093481154
+"GNI, PPP (current international $)",0.0008939244
+"Mortality rate, infant (per 1,000 live births)",0.0008755954
+"Population, female",0.0008754401
+Domestic general government health expenditure per capita (current US$),0.0008469842
+GNI (current LCU),0.00081299857
+"Fertility rate, total (births per woman)",0.00075622974
+"Population ages 15-64, total",0.00071592437
+"Imports of goods and services (BoP, current US$)",0.0007096387
+GDP (current LCU),0.00070352445
+"Immunization, DPT (% of children ages 12-23 months)",0.0006736622
+"External health expenditure per capita, PPP (current international $)",0.00051320926
+Final consumption expenditure (current LCU),0.00050054805
+S&P Global Equity Indices (annual % change),0.0004961577
+Current health expenditure per capita (current US$),0.00036753702
+"Prevalence of stunting, height for age, male (modeled estimate, % of children under 5)",0.00025203326
+Gross national expenditure (current US$),0.00023084629
+People practicing open defecation (% of population),0.00022762349
+"Population ages 00-04, female (% of female population)",0.00021141526
+Gross fixed capital formation (current US$),0.0001528866
+"Net ODA provided, total (constant 2021 US$)",0.00015261982
+Gross capital formation (current US$),0.00013540337
+"Net official flows from UN agencies, UNRWA (current US$)",0.00012484955
+Merchandise imports by the reporting economy (current US$),3.632799e-05
+"GNI, Atlas method (current US$)",2.3702352e-05
+region_Middle East & North Africa,0.0
+region_North America,0.0
+"Service imports (BoP, current US$)",0.0
+Gross domestic savings (% of GDP),0.0
+Refugees under the mandate of the UNRWA by country or territory of origin,0.0
+Population ages 15-64 (% of total population),0.0
+Gross national expenditure (current LCU),0.0
+People using safely managed drinking water services (% of population),0.0
+"People using at least basic sanitation services, rural (% of rural population)",0.0
+"People practicing open defecation, rural (% of rural population)",0.0
+"Survival to age 65, female (% of cohort)",0.0
+"Net ODA provided, total (current US$)",0.0
+Net ODA provided to the least developed countries (% of GNI),0.0
+region_Sub-Saharan Africa,0.0
+region_Western Europe,0.0
